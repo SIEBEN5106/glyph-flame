@@ -36,7 +36,7 @@ This tool was significantly enhanced using **AI assistance (Grok by xAI)** for i
 
 | Device | Status |
 |---|---|
-| Snowsky Echo | ✅ Tested on V1.7.0 firmware |
+| Snowsky Echo | ✅ Tested on V2.0.0 firmware |
 | 4GB Echo (Global Edition) | ⚠ May work, untested |
 | Snowsky Echo Mini | ⚠ May work, untested |
 | Other Rockchip RKnano devices | ⚠ May work, untested |
