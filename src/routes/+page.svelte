@@ -542,20 +542,18 @@ async function handleFontUpdate(e: CustomEvent<{
             <i class="fa-solid fa-check"></i> Apply Large ({fwState.replacedLargeFontCharacters.size})
           </button>
 
-          
-          <button class="tbtn" 
-                  onclick={async () => await fwState.alignAllGlyphsLeft()}
-                  disabled={fwState.isProcessing || !fwState.planeData}>
-            <i class="fa-solid fa-align-left"></i> 
-            Align All Left
-          </button>
-
-          
           <button class="tbtn" onclick={() => (showSequenceReplacer = true)} disabled={fwState.imageList.length === 0}>
             <i class="fa-solid fa-arrows-rotate"></i> sequence replacer
           </button>
           <button class="tbtn" onclick={() => (showBootAnimModal = true)} disabled={fwState.imageList.length === 0}>
             <i class="fa-solid fa-film"></i> boot animation
+          </button>
+
+          <button class="tbtn" 
+                  onclick={async () => await fwState.alignAllGlyphsLeft()}
+                  disabled={fwState.isProcessing || !fwState.planeData}>
+            <i class="fa-solid fa-align-left"></i> 
+            Align All Left
           </button>
         </div>
 
